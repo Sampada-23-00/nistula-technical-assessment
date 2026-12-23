@@ -5,7 +5,6 @@ A FastAPI service that receives inbound villa guest messages from any channel, c
 ---
 
 ## Endpoint
-
 ```
 POST /webhook/message
 ```
